@@ -22,6 +22,8 @@ The host companies can register company profiles, design work opportunities, vie
 
 The platform also employs a multi-signal matching system that takes into account a range of factors including skills, geographical location, and career aspirations, to suggest appropriate matches and opportunities.
 
+> **Note on the STAR method:** Each section of this portfolio is presented using the STAR method – **S**ituation, **T**ask, **A**ction and **R**esult – to show clearly what the context was, what was required of me, what I did, and what the outcome was.
+
 ## My Role
 
 I contributed to the project from both a **Full-Stack Development** and **Quality Assurance (QA)** perspective.
@@ -56,11 +58,19 @@ My responsibilities included:
 
 ## Evidence
 
-Our team used an Agile Development methodology while building the YES Platform, organizing development efforts, reporting on development progress and working towards common goals of the project.
+#### Situation
 
-Together, we wanted to create a platform which strengthens the link between youth and meaningful work experiences and provide host businesses with the capabilities to manage opportunities, candidates and workplace development.
+Our team was building the YES Platform, a mobile application meant to strengthen the link between South African youth and meaningful work experiences, while giving host businesses the capabilities to manage opportunities, candidates and workplace development. With several people working on different parts of the application, we needed an Agile Development methodology to organise our work, report on progress and keep everyone working towards the same goals.
 
-### Team Objectives
+#### Task
+
+My task, together with the team, was to agree on clear objectives and working agreements that would guide the project. As both a Full-Stack Developer and a QA engineer, I was also responsible for making sure that testing was built into the way we worked from the start.
+
+#### Action
+
+Together, we set the following team objectives:
+
+#### Team Objectives
 
 - Build a functional application for youth and host enterprises.
 - Provide separate experiences for youth and host users.
@@ -72,7 +82,9 @@ Together, we wanted to create a platform which strengthens the link between yout
 - Test functionality throughout development.
 - Identify and resolve defects.
 
-### Working Agreements
+We then agreed on the following working agreements:
+
+#### Working Agreements
 
 - Communicate development progress regularly.
 - Break larger features into smaller manageable tasks.
@@ -82,9 +94,11 @@ Together, we wanted to create a platform which strengthens the link between yout
 - Review completed functionality against requirements.
 - Test complete workflows after integration.
 
-## Team Charter Evidence
+#### Result
 
-The following evidence shows the planning and working agreements used by the team during the project.
+The team had a shared plan and set of rules that guided the project from start to finish. The following evidence shows the planning and working agreements used by the team during the project.
+
+## Team Charter Evidence
 
 ### Team Charter / Planning Screenshot
 
@@ -98,13 +112,21 @@ The following evidence shows the planning and working agreements used by the tea
 
 ## Reflection
 
-Working within an Agile team helped me understand that software development involves much more than writing code.
+#### Situation
 
-A big lesson I learned was that communication between development and testing is essential. Since I worked both as a Full-Stack Developer and an Engineer in QA, I had to make sure that a feature was technically functional and that it was user-friendly.
+Working within an Agile team showed me that software development involves much more than writing code.
 
-In addition, I have also understood how to communicate problems at an early stage. A small development flaw in the front end, back end API, or database could have a significant impact on a user's workflow.
+#### Task
 
-On the whole it was good to work in the team as it helped me to expand my knowledge of communication, accountability, collaboration and software development in an Agile environment.
+Because I worked as both a Full-Stack Developer and a QA engineer, I had to make sure that each feature was technically functional and also user-friendly.
+
+#### Action
+
+I communicated regularly with the team about progress and problems, and I raised issues early whenever I found them in the front end, back end API or database.
+
+#### Result
+
+I learned that communication between development and testing is essential, and that a small flaw in one part of the system can have a significant impact on a user's workflow. Working in the team helped me expand my knowledge of communication, accountability, collaboration and software development in an Agile environment.
 
 ---
 
@@ -112,14 +134,22 @@ On the whole it was good to work in the team as it helped me to expand my knowle
 
 ## Evidence
 
-User stories were used to describe features from the perspective of the users of the YES Platform.
+#### Situation
 
-The two main users were:
+The YES Platform had two main types of users with different needs:
 
 1. Youth candidates
 2. Host enterprises / SMEs
 
-Examples of user stories include:
+The team needed a way to describe features from the perspective of these users so that development stayed focused on what they actually wanted to achieve.
+
+#### Task
+
+My task was to understand and work from user stories, and to break them down into development tasks that I could implement and later test against the expected behaviour.
+
+#### Action
+
+User stories were written to describe the features from the perspective of the users. Examples include:
 
 | ID | User Story | Priority |
 |---|---|---|
@@ -157,15 +187,27 @@ Examples of user stories include:
 - Display ranked candidates.
 - Test candidate ranking.
 
+#### Result
+
+Breaking the candidate matching story into these tasks made a large feature manageable and gave me clear expected behaviour to test against.
+
 ## Reflection
 
-Working with user stories helped me understand how requirements can be translated into development work.
+#### Situation
 
-Instead of immediately thinking about technical implementation, user stories encouraged me to first consider what the user wanted to achieve.
+Requirements for the platform were written as user stories rather than technical instructions.
 
-Candidate matching, for example, appears to the user as one feature. Breaking it into tasks showed that it depended on several components, including profile information, task requirements, API communication, matching calculations and the user interface.
+#### Task
 
-From a QA perspective, user stories also provided clear expected behaviour that could be compared against the completed functionality.
+I needed to translate these stories into development work and later check the finished functionality against them.
+
+#### Action
+
+Instead of immediately thinking about technical implementation, I first considered what the user wanted to achieve, and then broke each story into smaller tasks.
+
+#### Result
+
+I discovered that candidate matching, which appears to the user as one feature, depends on several components, including profile information, task requirements, API communication, matching calculations and the user interface. From a QA perspective, user stories also gave me clear expected behaviour that could be compared against the completed functionality.
 
 ---
 
@@ -173,9 +215,17 @@ From a QA perspective, user stories also provided clear expected behaviour that 
 
 ## Evidence
 
-The Product Backlog contained the functionality, improvements and technical work required for the YES Platform.
+#### Situation
 
-Items were prioritised based on their importance to the main application workflows.
+The YES Platform required a large amount of functionality, improvements and technical work. Not all of it could be done at once, and some features depended on others.
+
+#### Task
+
+The team needed to list all the required work in one place and prioritise it according to its importance to the main application workflows.
+
+#### Action
+
+We created a Product Backlog and prioritised the items:
 
 | ID | Backlog Item | Type | Priority | Status |
 |---|---|---|---|---|
@@ -195,11 +245,25 @@ Items were prioritised based on their importance to the main application workflo
 | PB14 | Partner routing | Feature | Medium | Done |
 | PB15 | API connection configuration | Technical | Medium | Done |
 
+#### Result
+
+All fifteen backlog items were completed. Core functionality such as youth onboarding, host onboarding, task creation, candidate matching and candidate assignment was given higher priority because other functionality depended on it.
+
 ## Reflection
 
-The Product Backlog helped me understand the importance of prioritisation during software development.
+#### Situation
 
-Not every feature has the same level of importance. Core functionality such as youth onboarding, host onboarding, task creation, candidate matching and candidate assignment needed higher priority because other functionality depended on them.
+The project contained many features of different levels of importance.
+
+#### Task
+
+I needed to understand how the team decided what to work on first.
+
+#### Action
+
+I followed the priorities set in the Product Backlog and paid attention to which features other features relied on.
+
+#### Result
 
 I learned that a Product Backlog is not simply a list of features. It provides a structured view of the work required and helps the team determine which functionality should be addressed first.
 
@@ -209,9 +273,17 @@ I learned that a Product Backlog is not simply a list of features. It provides a
 
 ## Evidence
 
-While the Product Backlog represented the overall work required for the application, the Sprint Backlog contained the work selected for a particular sprint.
+#### Situation
 
-For example, a sprint focusing on candidate matching and assignment could contain the following:
+While the Product Backlog represented the overall work required for the application, the team could not develop everything at once. Work had to be selected for particular sprints.
+
+#### Task
+
+My task was to complete the sprint work assigned to me, including both development and QA tasks, for a sprint focusing on candidate matching and assignment.
+
+#### Action
+
+For this sprint, the Sprint Backlog contained the following tasks:
 
 | Task | Related Story | Status |
 |---|---|---|
@@ -227,15 +299,27 @@ For example, a sprint focusing on candidate matching and assignment could contai
 | Test candidate matching | QA | Done |
 | Test assignment workflow | QA | Done |
 
+#### Result
+
+All sprint tasks were completed, and functionality was tested as it was finished rather than waiting until the entire application was complete.
+
 ## Reflection
 
-Working with smaller groups of tasks helped me understand why Agile development uses sprints.
+#### Situation
 
-Trying to develop the entire application at once would make it difficult to track progress and identify problems. Dividing work into smaller goals made the development process more manageable.
+Developing the entire application at once would have made it difficult to track progress and identify problems.
 
-I also learned that features depend on previous work. For example, candidate matching depends on youth profiles and host opportunities being available. Candidate assignment then depends on the matching and candidate profile functionality.
+#### Task
 
-The sprint approach was also useful from a QA perspective because functionality could be tested as it was completed rather than waiting until the entire application was finished.
+I needed to work within smaller goals and understand how the pieces of work related to each other.
+
+#### Action
+
+I worked through the sprint tasks in order and tested each part as it was completed.
+
+#### Result
+
+I learned why Agile development uses sprints. Dividing work into smaller goals made development more manageable. I also learned that features depend on previous work: candidate matching depends on youth profiles and host opportunities being available, and candidate assignment depends on the matching and candidate profile functionality.
 
 ---
 
@@ -243,7 +327,17 @@ The sprint approach was also useful from a QA perspective because functionality 
 
 ## Evidence
 
-The Agile Logbook records development activities, progress, challenges, testing activities and lessons learned throughout the project.
+#### Situation
+
+Throughout the project, development activities, progress, challenges, testing activities and lessons learned needed to be recorded so that the team and I could track how the application changed.
+
+#### Task
+
+My task was to keep an Agile Logbook and take part in stand-up reporting to document my work honestly and regularly.
+
+#### Action
+
+I recorded my work in a Google Sheets logbook and provided stand-up reports during the project.
 
 ## Agile Logbook Evidence
 
@@ -262,36 +356,45 @@ The Agile Logbook records development activities, progress, challenges, testing 
 
 <img width="1119" height="485" alt="standup report 1png" src="https://github.com/user-attachments/assets/35836f26-7b50-43f3-9775-e9a25789d1cc" />
 
+#### Result
+
+The logbook gave a clear record of the work, challenges and lessons from the project. Two example entries are shown below in STAR format.
 
 ## Example Logbook Entry
 
 ### Development Activity – Candidate Matching
 
-**Work Completed:**
+#### Situation
 
-Worked with the candidate matching functionality. The system considered multiple factors when ranking candidates, including skills, location and career goals.
+I was working on the candidate matching functionality. Candidate suitability could not be determined accurately using only one factor.
 
-**Challenge:**
+#### Task
 
-Candidate suitability could not be determined accurately using only one factor.
+I needed to make the system rank candidates in a way that was accurate and useful to host enterprises.
 
-**Action Taken:**
+#### Action
 
-Multiple signals were considered when calculating candidate rankings, and reasons were provided to explain recommendations.
+Multiple signals were considered when calculating candidate rankings, including skills, location and career goals. Reasons were also provided to explain each recommendation.
 
-**What I Learned:**
+#### Result
 
-I learned that recommendation systems can provide more useful results when multiple pieces of information are considered. I also learned that users should be able to understand why the system has made a recommendation.
+The rankings became more useful because several pieces of information were considered. I learned that users should be able to understand why the system has made a recommendation.
 
 ---
 
 ## Example Logbook Entry – Quality Assurance
 
-**Work Completed:**
+#### Situation
 
-Tested different parts of the application and reviewed complete user workflows.
+I tested different parts of the application and reviewed complete user workflows. Some problems only became visible when multiple parts of the system were connected.
 
-Testing included:
+#### Task
+
+I needed to make sure the application worked correctly, not only as separate features but as a whole.
+
+#### Action
+
+Complete workflows were tested in addition to individual features. Testing included:
 
 - User registration
 - Profile updates
@@ -304,15 +407,7 @@ Testing included:
 - Navigation
 - Data persistence
 
-**Challenge:**
-
-Some problems only became visible when multiple parts of the system were connected.
-
-**Action Taken:**
-
-Complete workflows were tested in addition to individual features.
-
-**What I Learned:**
+#### Result
 
 I learned that testing individual components is important, but it is not enough. Integration testing is necessary because some defects only become visible when the frontend, backend and database interact.
 
@@ -320,13 +415,17 @@ I learned that testing individual components is important, but it is not enough.
 
 ## Agile Logbook Reflection
 
-Maintaining a record of development activities helped me reflect on how the application changed throughout development.
+#### Situation
 
-The project showed me that software development is an iterative process. Features are planned, developed, tested and improved based on the results of testing and feedback.
+Software development in this project was iterative. Features were planned, developed, tested and improved based on the results of testing and feedback.
 
-Working from both a Full-Stack Development and QA perspective gave me a better understanding of this process.
+#### Task
 
-I started thinking more about questions such as:
+I needed to reflect on how the application changed and how my own approach should change with it.
+
+#### Action
+
+I kept a record of my development activities and worked from both a Full-Stack Development and QA perspective. I started asking questions such as:
 
 - What happens if the user enters incorrect information?
 - What happens if the API is unavailable?
@@ -336,11 +435,27 @@ I started thinking more about questions such as:
 - Is information being saved correctly?
 - Does the complete workflow work?
 
-This changed the way I approached development and testing.
+#### Result
+
+This changed the way I approached development and testing, and gave me a better understanding of the iterative software development process.
 
 ---
 
 # 6. Application Evidence
+
+#### Situation
+
+The YES Platform needed to be shown as a working application, not only described.
+
+#### Task
+
+I needed to provide proof of the platform that was developed.
+
+#### Action
+
+I captured screenshots of key parts of the application.
+
+#### Result
 
 This section demonstrates the actual YES Platform that was developed.
 
@@ -364,7 +479,21 @@ This section demonstrates the actual YES Platform that was developed.
 
 # 7. GitHub Development Evidence
 
-Git and GitHub were used during development to manage source code and track changes to the application.
+#### Situation
+
+Several people were working on the same application, so the source code and changes needed to be managed carefully.
+
+#### Task
+
+I needed to use version control to manage source code and track changes to the application.
+
+#### Action
+
+Git and GitHub were used during development to manage source code and track changes.
+
+#### Result
+
+The repository and commit history below show the development work carried out during the project.
 
 ## GitHub Repository
 
@@ -377,7 +506,21 @@ Git and GitHub were used during development to manage source code and track chan
 
 # 8. Skills Developed
 
-Working on the YES Platform allowed me to develop both technical and professional skills.
+#### Situation
+
+Working on the YES Platform exposed me to a real software development project that covered mobile development, backend development, databases, APIs and testing.
+
+#### Task
+
+I needed to build both the technical and professional skills required to contribute as a developer and tester.
+
+#### Action
+
+I applied these skills through development, testing and teamwork on the platform.
+
+#### Result
+
+I developed the following skills.
 
 ## Technical Skills
 
@@ -410,19 +553,21 @@ Working on the YES Platform allowed me to develop both technical and professiona
 
 # 9. Overall Reflection
 
-The YES Platform project was an important part of my Work Integrated Learning experience because it allowed me to apply concepts that I had previously learned in an academic environment to a practical software development project.
+#### Situation
 
-One of the biggest differences I experienced was that real software development requires continuous problem-solving.
+The YES Platform project was an important part of my Work Integrated Learning experience because it allowed me to apply concepts that I had previously learned in an academic environment to a practical software development project. One of the biggest differences I experienced was that real software development requires continuous problem-solving.
 
-Implementing a feature is only one part of the process. The feature must also integrate with the rest of the application, handle unexpected situations and provide the intended experience to the user.
+#### Task
 
-My experience working across Full-Stack Development and Quality Assurance was particularly valuable.
+My task was to contribute across both Full-Stack Development and Quality Assurance. This meant implementing features that integrate with the rest of the application, handle unexpected situations and provide the intended experience to the user.
 
-Development taught me how different parts of an application communicate with each other, while QA taught me to question assumptions and look for situations where the application may not behave as expected.
+#### Action
 
-I also gained a better understanding of Agile development.
+I worked on development and testing at the same time. Development taught me how different parts of an application communicate with each other, while QA taught me to question assumptions and look for situations where the application may not behave as expected.
 
-User stories helped connect technical development to user needs. Product and Sprint Backlogs helped organise and prioritise work. Breaking features into smaller tasks made development more manageable, while testing and reflection helped identify areas that could be improved.
+I also applied Agile practices throughout the project. User stories helped connect technical development to user needs. Product and Sprint Backlogs helped organise and prioritise work. Breaking features into smaller tasks made development more manageable, while testing and reflection helped identify areas that could be improved.
+
+#### Result
 
 Overall, the YES Platform helped me grow as both a developer and tester and gave me a better understanding of how software is planned, developed, tested and improved within a professional environment.
 
@@ -430,10 +575,18 @@ Overall, the YES Platform helped me grow as both a developer and tester and gave
 
 # 10. Conclusion
 
-The YES Platform demonstrates the knowledge and practical skills I developed during my Work Integrated Learning experience.
+#### Situation
 
-The project brought together several areas of software development, including mobile development, backend development, databases, APIs, matching logic, testing and Agile project management.
+The YES Platform brought together several areas of software development, including mobile development, backend development, databases, APIs, matching logic, testing and Agile project management.
 
-Through this experience, I improved my technical abilities while also developing professional skills such as communication, teamwork, critical thinking and problem-solving.
+#### Task
 
-The experience has given me a stronger foundation for continuing my career in software development and Quality Assurance.
+My goal during my Work Integrated Learning placement was to apply my knowledge in practice and develop the skills needed for a career in software development and Quality Assurance.
+
+#### Action
+
+I contributed as a Full-Stack Developer and QA engineer, worked within an Agile team, and reflected on my work throughout the project.
+
+#### Result
+
+The YES Platform demonstrates the knowledge and practical skills I developed during my Work Integrated Learning experience. I improved my technical abilities while also developing professional skills such as communication, teamwork, critical thinking and problem-solving. The experience has given me a stronger foundation for continuing my career in software development and Quality Assurance.
