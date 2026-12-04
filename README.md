@@ -22,8 +22,6 @@ The host companies can register company profiles, design work opportunities, vie
 
 The platform also employs a multi-signal matching system that takes into account a range of factors including skills, geographical location, and career aspirations, to suggest appropriate matches and opportunities.
 
-> **Note on the STAR method:** Each section of this portfolio is presented using the STAR method – **S**ituation, **T**ask, **A**ction and **R**esult – to show clearly what the context was, what was required of me, what I did, and what the outcome was.
-
 ## My Role
 
 I contributed to the project from both a **Full-Stack Development** and **Quality Assurance (QA)** perspective.
